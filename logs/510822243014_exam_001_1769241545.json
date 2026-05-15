@@ -1,0 +1,150 @@
+{
+  "student_id": "510822243014",
+  "exam_id": "exam_001",
+  "start_time": "2026-01-24T13:29:05.880796",
+  "violations": [
+    {
+      "timestamp": "2026-01-24T13:29:46.133674",
+      "elapsed_time": 40.25,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: chrome.exe",
+      "count": 1
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.155278",
+      "elapsed_time": 40.27,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: chrome.exe",
+      "count": 2
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.177339",
+      "elapsed_time": 40.3,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: chrome.exe",
+      "count": 3
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.203798",
+      "elapsed_time": 40.32,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 4
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.232466",
+      "elapsed_time": 40.35,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 5
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.259662",
+      "elapsed_time": 40.38,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: chrome.exe",
+      "count": 6
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.288463",
+      "elapsed_time": 40.41,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 7
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.319875",
+      "elapsed_time": 40.44,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: chrome.exe",
+      "count": 8
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.349715",
+      "elapsed_time": 40.47,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: chrome.exe",
+      "count": 9
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.374948",
+      "elapsed_time": 40.49,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: chrome.exe",
+      "count": 10
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.399052",
+      "elapsed_time": 40.52,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: chrome.exe",
+      "count": 11
+    },
+    {
+      "timestamp": "2026-01-24T13:29:46.421999",
+      "elapsed_time": 40.54,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: chrome.exe",
+      "count": 12
+    },
+    {
+      "timestamp": "2026-01-24T13:29:48.522988",
+      "elapsed_time": 42.64,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 13
+    },
+    {
+      "timestamp": "2026-01-24T13:29:50.603627",
+      "elapsed_time": 44.72,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 14
+    },
+    {
+      "timestamp": "2026-01-24T13:29:52.681356",
+      "elapsed_time": 46.8,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 15
+    },
+    {
+      "timestamp": "2026-01-24T13:29:54.779392",
+      "elapsed_time": 48.9,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 16
+    }
+  ],
+  "activities": [
+    {
+      "timestamp": "2026-01-24T13:29:45.898890",
+      "elapsed_time": 40.02,
+      "type": "exam_started",
+      "data": null
+    },
+    {
+      "timestamp": "2026-01-24T13:29:54.877293",
+      "elapsed_time": 49.0,
+      "type": "exam_ended",
+      "data": {
+        "end_time": "2026-01-24T13:29:54.877216",
+        "total_time": 49.0,
+        "reason": "max_violations",
+        "total_violations": 16,
+        "total_activities": 1
+      }
+    }
+  ],
+  "system_info": {
+    "platform": "Windows",
+    "architecture": "64bit",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel",
+    "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "is_64bit": true,
+    "hostname": "DESKTOP-7H9FAKO",
+    "ip": "10.71.146.39"
+  },
+  "last_updated": "2026-01-24T13:29:54.902680"
+}

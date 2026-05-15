@@ -1,0 +1,30 @@
+# CBT Examination System - Required Packages
+# Install with: pip install -r requirements.txt
+
+# Core Dependencies (Required)
+keyboard>=0.13.5
+psutil>=5.9.0
+numpy>=1.21.0
+
+# Optional Dependencies (Recommended)
+pyaudio>=0.2.11  # For audio monitoring
+# Note: PyAudio may require additional setup on Windows
+# See README.md for installation instructions
+
+# Standard Library (No installation needed)
+# - tkinter (usually included with Python)
+# - threading
+# - socket
+# - json
+# - subprocess
+# - time
+# - datetime
+# - pathlib
+# - platform
+# - sys
+# - os
+
+# External Tools (Install separately)
+# - GCC/MinGW (for C/C++ support)
+# - JDK (for Java support)
+# - Node.js (for JavaScript support)

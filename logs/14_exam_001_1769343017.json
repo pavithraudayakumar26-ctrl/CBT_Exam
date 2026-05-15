@@ -1,0 +1,87 @@
+{
+  "student_id": "14",
+  "exam_id": "exam_001",
+  "start_time": "2026-01-25T17:40:17.420432",
+  "violations": [
+    {
+      "timestamp": "2026-01-25T17:41:32.281034",
+      "elapsed_time": 74.86,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 1
+    },
+    {
+      "timestamp": "2026-01-25T17:41:32.313622",
+      "elapsed_time": 74.89,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 2
+    },
+    {
+      "timestamp": "2026-01-25T17:41:32.342949",
+      "elapsed_time": 74.92,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 3
+    },
+    {
+      "timestamp": "2026-01-25T17:41:34.412172",
+      "elapsed_time": 76.99,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 4
+    },
+    {
+      "timestamp": "2026-01-25T17:41:36.470596",
+      "elapsed_time": 79.05,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 5
+    },
+    {
+      "timestamp": "2026-01-25T17:41:38.593198",
+      "elapsed_time": 81.17,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 6
+    },
+    {
+      "timestamp": "2026-01-25T17:41:40.656360",
+      "elapsed_time": 83.24,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 7
+    }
+  ],
+  "activities": [
+    {
+      "timestamp": "2026-01-25T17:41:32.064358",
+      "elapsed_time": 74.64,
+      "type": "exam_started",
+      "data": null
+    },
+    {
+      "timestamp": "2026-01-25T17:41:40.713551",
+      "elapsed_time": 83.29,
+      "type": "exam_ended",
+      "data": {
+        "end_time": "2026-01-25T17:41:40.713513",
+        "total_time": 83.29,
+        "reason": "max_violations",
+        "total_violations": 7,
+        "total_activities": 1
+      }
+    }
+  ],
+  "system_info": {
+    "platform": "Windows",
+    "architecture": "64bit",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel",
+    "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "is_64bit": true,
+    "hostname": "DESKTOP-7H9FAKO",
+    "ip": "127.0.0.1"
+  },
+  "last_updated": "2026-01-25T17:41:40.739767"
+}

@@ -1,0 +1,122 @@
+{
+  "student_id": "14",
+  "exam_id": "exam_001",
+  "start_time": "2026-01-27T10:09:29.556859",
+  "violations": [
+    {
+      "timestamp": "2026-01-27T10:09:41.242555",
+      "elapsed_time": 11.69,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 1
+    },
+    {
+      "timestamp": "2026-01-27T10:09:41.264631",
+      "elapsed_time": 11.71,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 2
+    },
+    {
+      "timestamp": "2026-01-27T10:09:41.290149",
+      "elapsed_time": 11.73,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 3
+    },
+    {
+      "timestamp": "2026-01-27T10:09:41.323894",
+      "elapsed_time": 11.77,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 4
+    },
+    {
+      "timestamp": "2026-01-27T10:09:41.352742",
+      "elapsed_time": 11.8,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 5
+    },
+    {
+      "timestamp": "2026-01-27T10:09:41.377636",
+      "elapsed_time": 11.82,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 6
+    },
+    {
+      "timestamp": "2026-01-27T10:09:41.402927",
+      "elapsed_time": 11.85,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 7
+    },
+    {
+      "timestamp": "2026-01-27T10:09:41.427136",
+      "elapsed_time": 11.87,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 8
+    },
+    {
+      "timestamp": "2026-01-27T10:09:43.481361",
+      "elapsed_time": 13.92,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 9
+    },
+    {
+      "timestamp": "2026-01-27T10:09:45.551503",
+      "elapsed_time": 15.99,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 10
+    },
+    {
+      "timestamp": "2026-01-27T10:09:47.648757",
+      "elapsed_time": 18.09,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 11
+    },
+    {
+      "timestamp": "2026-01-27T10:09:49.788754",
+      "elapsed_time": 20.23,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 12
+    }
+  ],
+  "activities": [
+    {
+      "timestamp": "2026-01-27T10:09:40.769050",
+      "elapsed_time": 11.21,
+      "type": "exam_started",
+      "data": null
+    },
+    {
+      "timestamp": "2026-01-27T10:09:49.829099",
+      "elapsed_time": 20.27,
+      "type": "exam_ended",
+      "data": {
+        "end_time": "2026-01-27T10:09:49.829066",
+        "total_time": 20.27,
+        "reason": "max_violations",
+        "total_violations": 12,
+        "total_activities": 1
+      }
+    }
+  ],
+  "system_info": {
+    "platform": "Windows",
+    "architecture": "64bit",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel",
+    "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "is_64bit": true,
+    "hostname": "DESKTOP-7H9FAKO",
+    "ip": "10.71.146.39"
+  },
+  "last_updated": "2026-01-27T10:09:49.850666"
+}

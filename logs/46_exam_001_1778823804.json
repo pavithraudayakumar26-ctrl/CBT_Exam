@@ -1,0 +1,315 @@
+{
+  "student_id": "46",
+  "exam_id": "exam_001",
+  "start_time": "2026-05-15T11:13:24.997117",
+  "violations": [
+    {
+      "timestamp": "2026-05-15T11:13:31.238994",
+      "elapsed_time": 6.24,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 1
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.254896",
+      "elapsed_time": 6.26,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 2
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.273921",
+      "elapsed_time": 6.28,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 3
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.295691",
+      "elapsed_time": 6.3,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 4
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.318675",
+      "elapsed_time": 6.32,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 5
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.343595",
+      "elapsed_time": 6.35,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 6
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.364604",
+      "elapsed_time": 6.37,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 7
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.392767",
+      "elapsed_time": 6.4,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 8
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.414008",
+      "elapsed_time": 6.42,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 9
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.438593",
+      "elapsed_time": 6.44,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 10
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.462421",
+      "elapsed_time": 6.47,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 11
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.482461",
+      "elapsed_time": 6.49,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 12
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.504195",
+      "elapsed_time": 6.51,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 13
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.526833",
+      "elapsed_time": 6.53,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 14
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.548416",
+      "elapsed_time": 6.55,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 15
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.573461",
+      "elapsed_time": 6.58,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 16
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.594347",
+      "elapsed_time": 6.6,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 17
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.619387",
+      "elapsed_time": 6.62,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 18
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.644155",
+      "elapsed_time": 6.65,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 19
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.668158",
+      "elapsed_time": 6.67,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 20
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.694522",
+      "elapsed_time": 6.7,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 21
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.721180",
+      "elapsed_time": 6.72,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 22
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.746978",
+      "elapsed_time": 6.75,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 23
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.770299",
+      "elapsed_time": 6.77,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 24
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.794368",
+      "elapsed_time": 6.8,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 25
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.815513",
+      "elapsed_time": 6.82,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 26
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.840317",
+      "elapsed_time": 6.84,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 27
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.866680",
+      "elapsed_time": 6.87,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 28
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.898341",
+      "elapsed_time": 6.9,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 29
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.928850",
+      "elapsed_time": 6.93,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 30
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.955642",
+      "elapsed_time": 6.96,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 31
+    },
+    {
+      "timestamp": "2026-05-15T11:13:31.983264",
+      "elapsed_time": 6.99,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 32
+    },
+    {
+      "timestamp": "2026-05-15T11:13:32.010446",
+      "elapsed_time": 7.01,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: powershell.exe",
+      "count": 33
+    },
+    {
+      "timestamp": "2026-05-15T11:13:32.036205",
+      "elapsed_time": 7.04,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: msedge.exe",
+      "count": 34
+    },
+    {
+      "timestamp": "2026-05-15T11:13:34.113699",
+      "elapsed_time": 9.12,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 35
+    },
+    {
+      "timestamp": "2026-05-15T11:13:36.198629",
+      "elapsed_time": 11.2,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 36
+    },
+    {
+      "timestamp": "2026-05-15T11:13:38.297914",
+      "elapsed_time": 13.3,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 37
+    },
+    {
+      "timestamp": "2026-05-15T11:13:40.402481",
+      "elapsed_time": 15.41,
+      "type": "blocked_app_attempt",
+      "details": "Attempted to open: explorer.exe",
+      "count": 38
+    }
+  ],
+  "activities": [
+    {
+      "timestamp": "2026-05-15T11:13:30.721188",
+      "elapsed_time": 5.72,
+      "type": "exam_started",
+      "data": null
+    },
+    {
+      "timestamp": "2026-05-15T11:13:40.442894",
+      "elapsed_time": 15.45,
+      "type": "exam_ended",
+      "data": {
+        "end_time": "2026-05-15T11:13:40.442861",
+        "total_time": 15.45,
+        "reason": "max_violations",
+        "total_violations": 38,
+        "total_activities": 1
+      }
+    },
+    {
+      "timestamp": "2026-05-15T11:14:06.114826",
+      "elapsed_time": 41.12,
+      "type": "code_execution",
+      "data": {
+        "language": "python",
+        "code_length": 35,
+        "output_length": 3,
+        "success": true
+      }
+    }
+  ],
+  "system_info": {
+    "platform": "Windows",
+    "architecture": "64bit",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel",
+    "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "is_64bit": true,
+    "hostname": "DESKTOP-7H9FAKO",
+    "ip": "172.28.179.39"
+  },
+  "last_updated": "2026-05-15T11:14:06.132334"
+}
